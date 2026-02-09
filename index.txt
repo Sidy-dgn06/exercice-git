@@ -1,1 +1,1 @@
-Bonjour Git !
+Bonjour Git !"DeuxiŠme ligne ajout‚e." 
